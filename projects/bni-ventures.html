@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BNI Ventures — Case Study · Alfatha Huga Anaku</title>
+  <meta name="description" content="Case study: redesigning the BNI Ventures corporate website — problem statements, project goals, research, key insights, and final results." />
+  <meta property="og:title" content="BNI Ventures — Case Study · Alfatha Huga Anaku" />
+  <meta property="og:image" content="/assets/img/bni/bni-home.webp" />
+  <meta name="theme-color" content="#141414" />
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/project.css" />
+</head>
+<body>
+  <!-- Halaman detail project (case study) BNI Ventures.
+       Gaya khusus halaman ini ada di css/project.css. -->
+  <div class="top-glow" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo">alfathahuga</a>
+      <nav class="header-actions">
+        <a href="/assets/Resume-Alfatha-Huga-Anaku.pdf" target="_blank" rel="noopener" class="link-arrow" data-link="resume">
+          Resume
+          <span class="icon-arrow" aria-hidden="true"></span>
+        </a>
+        <a href="https://www.linkedin.com/in/alfathahuga" class="btn btn-light" target="_blank" rel="noopener" data-link="linkedin">Lets Connect!</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="case">
+
+    <!-- ========== HERO ========== -->
+    <section class="case-hero container">
+      <a class="case-mock reveal" href="https://www.bniventures.co.id/id" target="_blank" rel="noopener" aria-label="Visit BNI Ventures website">
+        <span class="case-mock-img"><img src="/assets/img/bni/bni-home.webp" alt="" /></span>
+        <span class="case-mock-corners" aria-hidden="true"></span>
+        <img class="case-mock-logo" src="/assets/img/bni/logo.svg" alt="BNI Ventures" />
+        <span class="case-mock-cta">
+          <span>Visit<br />Website</span>
+          <span class="case-mock-arrow" aria-hidden="true"></span>
+        </span>
+      </a>
+      <div class="case-hero-text reveal">
+        <h1 class="case-title">BNI Ventures</h1>
+        <p class="case-lead">
+          A redesign of the corporate website for BNI Ventures, the corporate venture capital arm of BNI.
+          I rebuilt the content, structure, and visuals so the site loads faster, speaks to a wider audience
+          than just startups, and can be updated by the team through a self-service dashboard.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== PROBLEM STATEMENTS ========== -->
+    <section class="case-problems container">
+      <h2 class="case-h2 reveal"><span class="accent b">Problem</span> Statements</h2>
+      <div class="problem-row reveal">
+        <div class="problem">
+          <h3 class="problem-title"><span>1.</span> Site Feels Slow &amp; Poor Mobile UX</h3>
+          <p class="case-text">Heavy visuals and a clunky mobile experience slowed the site down across devices.</p>
+        </div>
+        <span class="problem-divider" aria-hidden="true"></span>
+        <div class="problem">
+          <h3 class="problem-title"><span>2.</span> Startup-Heavy Content</h3>
+          <p class="case-text">The site spoke mostly to startups, even though opportunities were open to a wider audience.</p>
+        </div>
+        <span class="problem-divider" aria-hidden="true"></span>
+        <div class="problem">
+          <h3 class="problem-title"><span>3.</span> Manual Content Updates</h3>
+          <p class="case-text">Updating visuals and page content required code changes instead of a self-service dashboard.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECT GOALS (judul menempel, kartu bergerak saat scroll) ========== -->
+    <section class="case-sticky case-alt" id="goals">
+      <div class="container sticky-inner">
+        <h2 class="sticky-title"><span>Project</span><span class="accent b indent-goals">Goals</span></h2>
+        <div class="sticky-list">
+          <article class="goal-row reveal" id="goal-1">
+            <div class="overlap-card dot-corners">
+              <h3 class="item-title"><span>1.</span> Attract More Audiences</h3>
+              <p class="item-text">Make the content speak to more than just startups so other businesses see the opportunity too.</p>
+              <a href="#result-1" class="btn btn-light goal-btn">How I Solved It?</a>
+            </div>
+            <div class="overlap-img"><img src="/assets/img/bni/goal-1.webp" alt="" loading="lazy" /></div>
+          </article>
+          <article class="goal-row reveal" id="goal-2">
+            <div class="overlap-card dot-corners">
+              <h3 class="item-title"><span>2.</span> Keep Content Fresh &amp; Up to Date</h3>
+              <p class="item-text">Make the website flexible enough so its content always stays relevant and up to date.</p>
+              <a href="#result-2" class="btn btn-light goal-btn">How I Solved It?</a>
+            </div>
+            <div class="overlap-img"><img src="/assets/img/bni/goal-2.webp" alt="" loading="lazy" /></div>
+          </article>
+          <article class="goal-row reveal" id="goal-3">
+            <div class="overlap-card dot-corners">
+              <h3 class="item-title"><span>3.</span> Faster &amp; Easier-to-Use Website</h3>
+              <p class="item-text">Use fewer animations so the website stays light and easy to access.</p>
+              <a href="#result-3" class="btn btn-light goal-btn">How I Solved It?</a>
+            </div>
+            <div class="overlap-img"><img src="/assets/img/bni/goal-3.webp" alt="" loading="lazy" /></div>
+          </article>
+          <article class="goal-row reveal" id="goal-4">
+            <div class="overlap-card dot-corners">
+              <h3 class="item-title"><span>4.</span> Highlighting BNV Arcade</h3>
+              <p class="item-text">Built a page for the BNV Arcade program to highlight it clearly, and attract more applicants.</p>
+              <a href="#result-4" class="btn btn-light goal-btn">How I Solved It?</a>
+            </div>
+            <div class="overlap-img"><img src="/assets/img/bni/goal-4.webp" alt="" loading="lazy" /></div>
+          </article>
+          <article class="goal-row reveal" id="goal-5">
+            <div class="overlap-card dot-corners">
+              <h3 class="item-title"><span>5.</span> Showing Key Data on the Dashboard</h3>
+              <p class="item-text">Put key data right on the dashboard so it is quicker to check and helps make faster, smoother decisions.</p>
+              <a href="#result-5" class="btn btn-light goal-btn">How I Solved It?</a>
+            </div>
+            <div class="overlap-img"><img src="/assets/img/bni/goal-5.webp" alt="" loading="lazy" /></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RESEARCH METHODS ========== -->
+    <section class="case-research container">
+      <h2 class="case-h2 reveal"><span class="accent b">Research</span> Methods</h2>
+      <div class="research-grid">
+        <article class="research-card dot-corners dot-sm reveal">
+          <h3 class="research-title">Competitor Analysis</h3>
+          <p class="case-text">I reviewed other venture capital websites to see how they set their visual tone, highlight key content, and introduce their brand and services.</p>
+        </article>
+        <article class="research-card dot-corners dot-sm reveal">
+          <h3 class="research-title">Content Audit</h3>
+          <p class="case-text">I refined less relevant or ineffective sections so the content stayed to the point and clearly showed what the website is about.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== KEY INSIGHTS (judul menempel, kartu bergerak saat scroll) ========== -->
+    <section class="case-sticky case-alt" id="insights">
+      <div class="container sticky-inner">
+        <h2 class="sticky-title"><span>Key</span><span class="accent b indent-insights">Insights</span></h2>
+        <div class="sticky-list sticky-list-insights">
+          <article class="insight-card reveal">
+            <span class="insight-tag">Competitor References</span>
+            <div class="insight-item">
+              <h3 class="item-title"><span>1.</span> Brand Voices</h3>
+              <p class="item-text">While checking other venture sites, I started thinking about how this website should sound when introducing its brand moving forward. Seeing different ways other firms set their tone gave me a clearer idea of how to shape the site&rsquo;s voice.</p>
+            </div>
+            <div class="insight-item">
+              <h3 class="item-title"><span>2.</span> Showing Portofolio</h3>
+              <p class="item-text">Another thing that stood out was how each venture firm displays its portfolio. Every site presents its portfolio differently depending on its own style and internal rules, which gave me useful ideas for how to structure ours.</p>
+            </div>
+            <div class="insight-item">
+              <h3 class="item-title"><span>3.</span> Matching Client Needs</h3>
+              <p class="item-text">Once I gathered these references, I brought them to BNI Ventures to review together. We discussed which ideas made sense so everything could be adjusted to their preferences and internal guidelines.</p>
+            </div>
+          </article>
+          <article class="insight-card reveal">
+            <span class="insight-tag">Better Information Architecture</span>
+            <div class="insight-item">
+              <h3 class="item-title"><span>1.</span> Switching to a Navbar</h3>
+              <p class="item-text">The old website used a sidebar-only setup without any navbar. Even though it looked minimal, I worried it wouldn&rsquo;t be intuitive for certain groups (such as older users), so switching to a standard navbar was a safer choice.</p>
+            </div>
+            <div class="insight-item">
+              <h3 class="item-title"><span>2.</span> Delete &amp; Simplify Some Useless Section</h3>
+              <p class="item-text">Some sections felt way too wordy, so I simplified them. Long blocks of text can make users feel lazy to read further, so keeping it lighter helped keep them engaged.</p>
+            </div>
+            <div class="insight-item">
+              <h3 class="item-title"><span>3.</span> Easy to Understand for Everyone</h3>
+              <p class="item-text">I also wanted the site to make sense to general audiences who aren&rsquo;t familiar with the venture capital space. Since the previous content felt hard for regular visitors to follow, I reworked it to be much clearer.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FINAL RESULTS ========== -->
+    <section class="case-results" id="results">
+      <img class="arc arc-top" src="/assets/img/neon-arc.webp" alt="" aria-hidden="true" />
+      <img class="arc arc-top-right" src="/assets/img/neon-arc.webp" alt="" aria-hidden="true" />
+      <div class="container">
+        <h2 class="case-h2 center reveal">Final <span class="accent b">Results</span></h2>
+        <div class="result-row reveal" id="result-1">
+          <div class="overlap-card dot-corners">
+            <h3 class="item-title"><span>1.</span> Content That Speaks to a Wider Audience</h3>
+            <p class="item-text">I reframed several narratives into a more general context, so the site no longer speaks only to startups. Corporates, investors, and partners can now see how they can work with BNI Ventures, and the copy is more to the point so even visitors new to venture capital quickly understand what it does.</p>
+            <a href="#goal-1" class="btn btn-ghost-accent result-back">
+              Back to The Goals
+              <span class="icon-arrow icon-up" aria-hidden="true"></span>
+            </a>
+          </div>
+          <div class="overlap-img"><img src="/assets/img/bni/goal-1.webp" alt="Content That Speaks to a Wider Audience" loading="lazy" /></div>
+        </div>
+        <div class="result-row is-reversed reveal" id="result-2">
+          <div class="overlap-card dot-corners">
+            <h3 class="item-title"><span>2.</span> Content the Team Can Update Themselves</h3>
+            <p class="item-text">Articles, programs, news, and key visuals are now managed from a CMS dashboard instead of code. The BNI Ventures team can publish and update content on their own, so the website stays fresh without waiting for a developer.</p>
+            <a href="#goal-2" class="btn btn-ghost-accent result-back">
+              Back to The Goals
+              <span class="icon-arrow icon-up" aria-hidden="true"></span>
+            </a>
+          </div>
+          <div class="overlap-img"><img src="/assets/img/bni/goal-2.webp" alt="Content the Team Can Update Themselves" loading="lazy" /></div>
+        </div>
+        <div class="result-row reveal" id="result-3">
+          <div class="overlap-card dot-corners">
+            <h3 class="item-title"><span>3.</span> A Lighter, Faster Website</h3>
+            <p class="item-text">I cut down heavy visuals and decorative animations, and kept only the motion that helps guide the eye. Pages load faster and feel smoother to use, especially on mobile, where the old site felt clunky.</p>
+            <a href="#goal-3" class="btn btn-ghost-accent result-back">
+              Back to The Goals
+              <span class="icon-arrow icon-up" aria-hidden="true"></span>
+            </a>
+          </div>
+          <div class="overlap-img"><img src="/assets/img/bni/goal-3.webp" alt="A Lighter, Faster Website" loading="lazy" /></div>
+        </div>
+        <div class="result-row is-reversed reveal" id="result-4">
+          <div class="overlap-card dot-corners">
+            <h3 class="item-title"><span>4.</span> A Dedicated Page for BNV Arcade</h3>
+            <p class="item-text">BNV Arcade now has its own page that explains the program, its benefits, and the past winners in one place, with a clear call to action to apply. The program no longer gets lost between other content.</p>
+            <a href="#goal-4" class="btn btn-ghost-accent result-back">
+              Back to The Goals
+              <span class="icon-arrow icon-up" aria-hidden="true"></span>
+            </a>
+          </div>
+          <div class="overlap-img"><img src="/assets/img/bni/goal-4.webp" alt="A Dedicated Page for BNV Arcade" loading="lazy" /></div>
+        </div>
+        <div class="result-row reveal" id="result-5">
+          <div class="overlap-card dot-corners">
+            <h3 class="item-title"><span>5.</span> Key Data Right on the Dashboard</h3>
+            <p class="item-text">The dashboard now opens with the key numbers and latest activity up front, so the team can check what matters at a glance and make decisions faster, without digging through several pages.</p>
+            <a href="#goal-5" class="btn btn-ghost-accent result-back">
+              Back to The Goals
+              <span class="icon-arrow icon-up" aria-hidden="true"></span>
+            </a>
+          </div>
+          <div class="overlap-img"><img src="/assets/img/bni/goal-5.webp" alt="Key Data Right on the Dashboard" loading="lazy" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MORE GREAT THINGS ========== -->
+    <section class="projects case-more">
+      <img class="arc arc-top" src="/assets/img/neon-arc.webp" alt="" aria-hidden="true" />
+      <img class="arc arc-bottom" src="/assets/img/neon-arc.webp" alt="" aria-hidden="true" />
+      <div class="container">
+        <h2 class="section-title center reveal">More <span class="accent">Great</span> Things</h2>
+        <!-- Carousel: geser dengan tombol panah, swipe, atau scroll horizontal -->
+        <div class="carousel reveal" data-carousel>
+          <div class="carousel-track" tabindex="0" aria-label="Other projects">
+            <article class="project-card is-visible">
+              <a href="https://satu.duluin.com/" class="project-thumb" target="_blank" rel="noopener" aria-label="Visit Satu Digital Creative website">
+                <img src="/assets/img/satu.webp" alt="Satu Digital Creative website shown on a laptop" loading="lazy" />
+                <span class="thumb-overlay">
+                  <span class="thumb-label">Visit Website</span>
+                  <img class="thumb-arrow" src="/assets/icons/arrow-up-right-lg.svg" width="40" height="40" alt="" />
+                </span>
+              </a>
+              <h3 class="project-name">Satu Digital Creative</h3>
+              <p class="project-text">
+                A website for a digital agency offering branding, social media management, web development,
+                and company registration, with clear service packages and a quick path to contact via WhatsApp.
+              </p>
+            </article>
+            <article class="project-card is-visible">
+              <a href="https://soffalux.com/" class="project-thumb" target="_blank" rel="noopener" aria-label="Visit Soffalux website">
+                <img src="/assets/img/soffalux.webp" alt="Soffalux website shown on a laptop" loading="lazy" />
+                <span class="thumb-overlay">
+                  <span class="thumb-label">Visit Website</span>
+                  <img class="thumb-arrow" src="/assets/icons/arrow-up-right-lg.svg" width="40" height="40" alt="" />
+                </span>
+              </a>
+              <h3 class="project-name">Soffalux</h3>
+              <p class="project-text">
+                A company profile for a logistics company shipping goods across Indonesia with dry and
+                reefer containers, highlighting 24/7 monitoring, cargo security, and shipment insurance.
+              </p>
+            </article>
+            <article class="project-card is-visible">
+              <a href="https://cowayjakartaofficial.id/" class="project-thumb" target="_blank" rel="noopener" aria-label="Visit Coway Jakarta website">
+                <img src="/assets/img/coway.webp" alt="Coway Jakarta website shown on a laptop" loading="lazy" />
+                <span class="thumb-overlay">
+                  <span class="thumb-label">Visit Website</span>
+                  <img class="thumb-arrow" src="/assets/icons/arrow-up-right-lg.svg" width="40" height="40" alt="" />
+                </span>
+              </a>
+              <h3 class="project-name">Coway Jakarta</h3>
+              <p class="project-text">
+                An official sales website for Coway water and air purifiers. Visitors can browse the product
+                catalog, compare installment plans and promos, and order with free installation straight through WhatsApp.
+              </p>
+            </article>
+            <article class="project-card is-visible">
+              <a href="https://rilinegroup.com/rve-trans" class="project-thumb" target="_blank" rel="noopener" aria-label="Visit Riline Velocity Express website">
+                <img src="/assets/img/riline.webp" alt="RVE Trans website shown on a laptop" loading="lazy" />
+                <span class="thumb-overlay">
+                  <span class="thumb-label">Visit Website</span>
+                  <img class="thumb-arrow" src="/assets/icons/arrow-up-right-lg.svg" width="40" height="40" alt="" />
+                </span>
+              </a>
+              <h3 class="project-name">Riline Velocity Express</h3>
+              <p class="project-text">
+                A landing page for an electric vehicle fleet operator, presenting its fleet management
+                services, partnerships, and investment opportunities for corporate partners and investors.
+              </p>
+            </article>
+            <article class="project-card is-visible">
+              <a href="https://markin.duluin.com/en" class="project-thumb" target="_blank" rel="noopener" aria-label="Visit Markin by Duluin website">
+                <img src="/assets/img/markin.webp" alt="Markin by Duluin website shown on a laptop" loading="lazy" />
+                <span class="thumb-overlay">
+                  <span class="thumb-label">Visit Website</span>
+                  <img class="thumb-arrow" src="/assets/icons/arrow-up-right-lg.svg" width="40" height="40" alt="" />
+                </span>
+              </a>
+              <h3 class="project-name">Markin by Duluin</h3>
+              <p class="project-text">
+                A certified digital signature platform for sending, signing, and managing documents
+                online using e-signatures, e-Meterai, e-Stamp, and document verification on web and mobile.
+              </p>
+            </article>
+            <article class="project-card is-visible">
+              <a href="https://duluin.com/duluin-innovation" class="project-thumb" target="_blank" rel="noopener" aria-label="Visit Duluinnovation website">
+                <img src="/assets/img/duluinnovation.webp" alt="Duluinnovation website shown on a laptop" loading="lazy" />
+                <span class="thumb-overlay">
+                  <span class="thumb-label">Visit Website</span>
+                  <img class="thumb-arrow" src="/assets/icons/arrow-up-right-lg.svg" width="40" height="40" alt="" />
+                </span>
+              </a>
+              <h3 class="project-name">Duluinnovation</h3>
+              <p class="project-text">
+                A campaign page for Duluin’s student innovation competition, where participants build
+                digital solutions for real startup and SaaS challenges, with prizes and internship chances.
+              </p>
+            </article>
+          </div>
+          <div class="carousel-nav">
+            <button type="button" class="carousel-btn is-prev" data-dir="-1" aria-label="Previous projects"><span aria-hidden="true"></span></button>
+            <button type="button" class="carousel-btn" data-dir="1" aria-label="Next projects"><span aria-hidden="true"></span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="/" class="logo">alfathahuga</a>
+      <span class="footer-line" aria-hidden="true"></span>
+      <nav class="footer-nav">
+        <a href="/#works">My Works</a>
+        <img src="/assets/icons/dot.svg" width="4" height="4" alt="" />
+        <a href="/assets/Resume-Alfatha-Huga-Anaku.pdf" target="_blank" rel="noopener" data-link="resume">Resume</a>
+        <img src="/assets/icons/dot.svg" width="4" height="4" alt="" />
+        <a href="/#contact">Contact Me</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/carousel.js"></script>
+</body>
+</html>

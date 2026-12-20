@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alfatha Huga Anaku — Lead UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Alfatha Huga Anaku, Lead UI/UX Designer at Duluin Group. Crafting impactful digital experiences for web and mobile." />
+  <meta property="og:title" content="Alfatha Huga Anaku — Lead UI/UX Designer" />
+  <meta property="og:description" content="Crafting impactful digital experiences for web and mobile." />
+  <meta property="og:image" content="/assets/img/hero.webp" />
+  <meta name="theme-color" content="#141414" />
+  <!-- Favicon: favicon.svg otomatis hitam di tema terang & putih di tema gelap -->
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="is-splashing">
+  <!-- Splash screen: "Hello" diketik huruf per huruf, lalu memudar.
+       Teks yang diketik diatur lewat data-text. Durasi ada di css/style.css
+       bagian "Splash screen" dan js/main.js bagian "Splash screen". -->
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash-content">
+      <span class="splash-name" data-text="Hello!"><span class="splash-typed"></span></span>
+    </div>
+  </div>
+  <!-- Top glow decoration -->
+  <div class="top-glow" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">alfathahuga</a>
+      <nav class="header-actions">
+        <a href="/assets/Resume-Alfatha-Huga-Anaku.pdf" target="_blank" rel="noopener" class="link-arrow" data-link="resume">
+          Resume
+          <span class="icon-arrow" aria-hidden="true"></span>
+        </a>
+        <a href="https://www.linkedin.com/in/alfathahuga" class="btn btn-light" target="_blank" rel="noopener" data-link="linkedin">Lets Connect!</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="hero-text reveal">
+        <h1 class="hero-title">Crafting <span class="accent">Impactful</span> Digital Experiences</h1>
+        <p class="hero-sub">
+          Hi, I’m <strong>Alfatha Huga Anaku</strong>— currently work as a <strong>Lead UI/UX Designer</strong> at Duluin Group.<br class="br-desktop" />
+          I’ve helped to turn complex ideas into seamless digital products.
+        </p>
+      </div>
+
+      <ul class="stats reveal">
+        <li class="stat">
+          <span class="dots dots-sm" aria-hidden="true"></span>
+          <img src="/assets/icons/brush.svg" width="16" height="16" alt="" />
+          +2 Years of Experience
+        </li>
+        <li class="stat">
+          <span class="dots dots-sm" aria-hidden="true"></span>
+          <img src="/assets/icons/folder-check.svg" width="16" height="16" alt="" />
+          +40 Project Created
+        </li>
+        <li class="stat">
+          <span class="dots dots-sm" aria-hidden="true"></span>
+          <img src="/assets/icons/person-check.svg" width="16" height="16" alt="" />
+          +50k Users Impacted
+        </li>
+      </ul>
+
+      <div class="hero-image reveal">
+        <img src="/assets/img/hero.webp" alt="Alfatha presenting on stage in front of an audience" />
+      </div>
+    </section>
+
+    <!-- ========== STATEMENT ========== -->
+    <section class="statement">
+      <figure class="statement-quote reveal">
+        <blockquote class="statement-text">
+          Making every page or screen self-evident is like having good lighting in a store:
+          <span>just makes everything seem better.</span>
+        </blockquote>
+        <figcaption class="statement-source">- Steve Krug -</figcaption>
+      </figure>
+      <div class="swoosh swoosh-right" aria-hidden="true">
+        <div class="swoosh-inner"><img src="/assets/icons/arrow-1.svg" alt="" /></div>
+      </div>
+      <div class="swoosh swoosh-left" aria-hidden="true">
+        <div class="swoosh-inner"><img src="/assets/icons/arrow-2.svg" alt="" /></div>
+      </div>
+    </section>
+
+    <!-- ========== MY GREATEST THINGS (featured) ========== -->
+    <section class="featured" id="works">
+
+      <div class="container">
+        <div class="featured-head reveal">
+          <h2 class="featured-title">
+            <span class="t1">My</span>
+            <span class="t2">Greatest</span>
+            <span class="t3">Things</span>
+          </h2>
+          <p class="featured-desc">
+            A closer look at the project I’m most proud of — from understanding the business goals
+            and mapping user journeys, to shipping a polished interface that real people rely on every day.
+          </p>
+        </div>
+
+        <article class="featured-card reveal">
+          <span class="dots dots-lg" aria-hidden="true"></span>
+          <div class="featured-image">
+            <img src="/assets/img/project.webp" alt="BNI Ventures website shown on a laptop" loading="lazy" />
+          </div>
+          <div class="featured-body">
+            <div>
+              <h3 class="featured-name">BNI Ventures</h3>
+              <p class="featured-text">
+                The corporate website of BNI Ventures, the corporate venture capital arm of BNI.
+                It presents its three pillars (Investment, Innovation, and Synergy), its startup
+                programs, and the latest news and publications, with clear paths for startups to
+                collaborate and for partners to invest, in Indonesian and English.
+              </p>
+            </div>
+            <div class="btn-row">
+              <a href="/projects/bni-ventures.html" class="btn btn-light">See Details</a>
+              <a href="https://www.bniventures.co.id/id" class="btn btn-outline" target="_blank" rel="noopener">
+                Visit Website
+                <span class="icon-arrow" aria-hidden="true"></span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== ANOTHER GREATEST THINGS ========== -->
+    <section class="projects">
+      <img class="arc arc-top" src="/assets/img/neon-arc.webp" alt="" aria-hidden="true" />
+      <img class="arc arc-bottom" src="/assets/img/neon-arc.webp" alt="" aria-hidden="true" />
+
+      <div class="container">
+        <h2 class="section-title center reveal">More <span class="accent">Great</span> Things</h2>
+
+        <div class="project-grid">
+          <!--
+            Untuk menambah project baru: salin satu blok <article class="project-card"> ... </article>,
+            lalu ganti gambar, judul, deskripsi, dan link-nya.
+          -->
+          <article class="project-card reveal">
+            <a href="https://satu.duluin.com/" class="project-thumb" target="_blank" rel="noopener" aria-label="Visit Satu Digital Creative website">
+              <img src="/assets/img/satu.webp" alt="Satu Digital Creative website shown on a laptop" loading="lazy" />
+              <span class="thumb-overlay">
+                <span class="thumb-label">Visit Website</span>
+                <img class="thumb-arrow" src="/assets/icons/arrow-up-right-lg.svg" width="40" height="40" alt="" />
+              </span>
+            </a>
+            <h3 class="project-name">Satu Digital Creative</h3>
+            <p class="project-text">
+              A website for a digital agency offering branding, social media management, web development,
+              and company registration, with clear service packages and a quick path to contact via WhatsApp.
+            </p>
+          </article>
+
+          <article class="project-card reveal">
+            <a href="https://soffalux.com/" class="project-thumb" target="_blank" rel="noopener" aria-label="Visit Soffalux website">
+              <img src="/assets/img/soffalux.webp" alt="Soffalux website shown on a laptop" loading="lazy" />
+              <span class="thumb-overlay">
+                <span class="thumb-label">Visit Website</span>
+                <img class="thumb-arrow" src="/assets/icons/arrow-up-right-lg.svg" width="40" height="40" alt="" />
+              </span>
+            </a>
+            <h3 class="project-name">Soffalux</h3>
+            <p class="project-text">
+              A company profile for a logistics company shipping goods across Indonesia with dry and
+              reefer containers, highlighting 24/7 monitoring, cargo security, and shipment insurance.
+            </p>
+          </article>
+
+          <article class="project-card reveal">
+            <a href="https://cowayjakartaofficial.id/" class="project-thumb" target="_blank" rel="noopener" aria-label="Visit Coway Jakarta website">
+              <img src="/assets/img/coway.webp" alt="Coway Jakarta website shown on a laptop" loading="lazy" />
+              <span class="thumb-overlay">
+                <span class="thumb-label">Visit Website</span>
+                <img class="thumb-arrow" src="/assets/icons/arrow-up-right-lg.svg" width="40" height="40" alt="" />
+              </span>
+            </a>
+            <h3 class="project-name">Coway Jakarta</h3>
+            <p class="project-text">
+              An official sales website for Coway water and air purifiers. Visitors can browse the product
+              catalog, compare installment plans and promos, and order with free installation straight through WhatsApp.
+            </p>
+          </article>
+
+          <article class="project-card reveal">
+            <a href="https://rilinegroup.com/rve-trans" class="project-thumb" target="_blank" rel="noopener" aria-label="Visit Riline Velocity Express website">
+              <img src="/assets/img/riline.webp" alt="RVE Trans website shown on a laptop" loading="lazy" />
+              <span class="thumb-overlay">
+                <span class="thumb-label">Visit Website</span>
+                <img class="thumb-arrow" src="/assets/icons/arrow-up-right-lg.svg" width="40" height="40" alt="" />
+              </span>
+            </a>
+            <h3 class="project-name">Riline Velocity Express</h3>
+            <p class="project-text">
+              A landing page for an electric vehicle fleet operator, presenting its fleet management
+              services, partnerships, and investment opportunities for corporate partners and investors.
+            </p>
+          </article>
+
+          <article class="project-card reveal">
+            <a href="https://markin.duluin.com/en" class="project-thumb" target="_blank" rel="noopener" aria-label="Visit Markin by Duluin website">
+              <img src="/assets/img/markin.webp" alt="Markin by Duluin website shown on a laptop" loading="lazy" />
+              <span class="thumb-overlay">
+                <span class="thumb-label">Visit Website</span>
+                <img class="thumb-arrow" src="/assets/icons/arrow-up-right-lg.svg" width="40" height="40" alt="" />
+              </span>
+            </a>
+            <h3 class="project-name">Markin by Duluin</h3>
+            <p class="project-text">
+              A certified digital signature platform for sending, signing, and managing documents
+              online using e-signatures, e-Meterai, e-Stamp, and document verification on web and mobile.
+            </p>
+          </article>
+
+          <article class="project-card reveal">
+            <a href="https://duluin.com/duluin-innovation" class="project-thumb" target="_blank" rel="noopener" aria-label="Visit Duluinnovation website">
+              <img src="/assets/img/duluinnovation.webp" alt="Duluinnovation website shown on a laptop" loading="lazy" />
+              <span class="thumb-overlay">
+                <span class="thumb-label">Visit Website</span>
+                <img class="thumb-arrow" src="/assets/icons/arrow-up-right-lg.svg" width="40" height="40" alt="" />
+              </span>
+            </a>
+            <h3 class="project-name">Duluinnovation</h3>
+            <p class="project-text">
+              A campaign page for Duluin’s student innovation competition, where participants build
+              digital solutions for real startup and SaaS challenges, with prizes and internship chances.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about" id="about">
+      <div class="container about-inner">
+        <div class="about-photo reveal">
+          <img src="/assets/img/about.webp" alt="Portrait of Alfatha Huga Anaku" loading="lazy" />
+          <h2 class="about-title">About Me</h2>
+        </div>
+
+        <div class="about-content">
+          <div class="about-intro reveal">
+            <p class="about-text">
+              As a <strong>UI/UX Designer</strong> with 2+ years of experience, I specialize in website &amp; mobile UI,
+              design systems, user flows, and interface architecture to design intuitive products that solve real
+              user problems while driving measurable business impact.
+            </p>
+            <div class="connect">
+              <p>Lets Connect!</p>
+              <div class="socials">
+                <a href="https://www.linkedin.com/in/alfathahuga" target="_blank" rel="noopener" aria-label="LinkedIn" data-link="linkedin">
+                  <img src="/assets/icons/linkedin.svg" width="32" height="32" alt="" />
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <hr class="divider" />
+
+          <!-- Work Experience -->
+          <div class="timeline-block">
+            <h2 class="section-title"><span class="accent">Work</span> Experience</h2>
+
+            <ol class="timeline">
+              <li class="timeline-row reveal">
+                <div class="dates"><span>Dec 2024</span><span>May 2025</span></div>
+                <div class="exp-card">
+                  <div class="exp-logo">
+                    <img src="/assets/icons/logo-makers.svg" width="96" height="96" alt="Makers Institute logo" />
+                  </div>
+                  <div class="exp-body">
+                    <div>
+                      <h3 class="exp-name">Makers Institute · Bandung</h3>
+                      <p class="exp-role">UI/UX Designer - 5 Months</p>
+                    </div>
+                    <p class="exp-text">Designed websites and dashboards for client projects, from user flows and wireframes to high-fidelity prototypes ready for development.</p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="timeline-row reveal">
+                <div class="dates"><span>May 2025</span><span>Sept 2026</span></div>
+                <div class="exp-card">
+                  <div class="exp-logo logo-duluin" role="img" aria-label="Duluin logo">
+                    <img class="duluin-mark" src="/assets/icons/logo-duluin-mark.svg" width="17" height="17" alt="" />
+                    <img class="duluin-text" src="/assets/icons/logo-duluin-text.svg" width="77" height="19" alt="" />
+                  </div>
+                  <div class="exp-body">
+                    <div>
+                      <h3 class="exp-name">Duluin Group · Bandung</h3>
+                      <p class="exp-role">UI/UX Designer - 1 year 4 months</p>
+                    </div>
+                    <p class="exp-text">Designed web and mobile interfaces across Duluin’s product ecosystem and worked closely with developers to ship features on time.</p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="timeline-row reveal">
+                <div class="dates"><span>Sept 2026</span><span>Now</span></div>
+                <div class="exp-card">
+                  <div class="exp-logo logo-duluin" role="img" aria-label="Duluin logo">
+                    <img class="duluin-mark" src="/assets/icons/logo-duluin-mark.svg" width="17" height="17" alt="" />
+                    <img class="duluin-text" src="/assets/icons/logo-duluin-text.svg" width="77" height="19" alt="" />
+                  </div>
+                  <div class="exp-body">
+                    <div>
+                      <h3 class="exp-name">Duluin Group · Bandung</h3>
+                      <p class="exp-role">Lead UI/UX Designer - Now</p>
+                    </div>
+                    <p class="exp-text">Leading the design team: owning the design system, reviewing work, and aligning product decisions with stakeholders.</p>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Education -->
+          <div class="timeline-block">
+            <h2 class="section-title accent">Education</h2>
+            <ol class="timeline">
+              <li class="timeline-row reveal">
+                <div class="dates"><span>Aug 2020</span><span>Dec 2024</span></div>
+                <div class="exp-card">
+                  <div class="exp-logo">
+                    <img src="/assets/icons/logo-telkom.svg" width="79" height="96" alt="Telkom University logo" />
+                  </div>
+                  <div class="exp-body">
+                    <div>
+                      <h3 class="exp-name">Telkom University</h3>
+                      <p class="exp-role">Bachelor of Information Systems - 3.69 GPA</p>
+                    </div>
+                    <p class="exp-text">Studied how technology supports business, with a focus on system analysis, user-centered design, and human-computer interaction.</p>
+                  </div>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHAT I DO (kemampuan) ========== -->
+    <section class="skills" id="skills">
+      <div class="container skills-inner">
+        <h2 class="skills-title reveal">What I <span class="accent">Do</span></h2>
+        <ol class="skill-list">
+          <li class="skill-item reveal">Mobile App Design</li>
+          <li class="skill-item reveal">Website Design</li>
+          <li class="skill-item reveal">UX Audit &amp; Information Architecture</li>
+          <li class="skill-item reveal">Maintain Design System</li>
+          <li class="skill-item reveal">Design Logo</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT (blok #181818 di desain) ========== -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner reveal">
+        <h2 class="contact-title">Have a project in mind? <br />Let’s build something <span class="accent">great</span> together.</h2>
+        <p class="contact-text">
+          I’m open to new collaborations, freelance projects, and full-time opportunities.
+          Drop me a message and I’ll get back to you as soon as possible.
+        </p>
+        <div class="btn-row center">
+          <a href="https://www.linkedin.com/in/alfathahuga" class="btn btn-light" target="_blank" rel="noopener" data-link="linkedin">Lets Connect!</a>
+          <a href="/assets/Resume-Alfatha-Huga-Anaku.pdf" target="_blank" rel="noopener" class="btn btn-outline" data-link="resume">
+            Resume
+            <span class="icon-arrow" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#top" class="logo">alfathahuga</a>
+      <span class="footer-line" aria-hidden="true"></span>
+      <nav class="footer-nav">
+        <a href="#works">My Works</a>
+        <img src="/assets/icons/dot.svg" width="4" height="4" alt="" />
+        <a href="/assets/Resume-Alfatha-Huga-Anaku.pdf" target="_blank" rel="noopener" data-link="resume">Resume</a>
+        <img src="/assets/icons/dot.svg" width="4" height="4" alt="" />
+        <a href="#contact">Contact Me</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
